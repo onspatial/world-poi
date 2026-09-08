@@ -1,5 +1,7 @@
 <img width="3093" height="1480" alt="fsq_osm_coordinates_trg2m" src="https://github.com/user-attachments/assets/90409db6-34f2-4a58-98ee-f136af26bbbe" />
 
+Maps were generated using QGIS (version 3.44)
+
 # Download the Dataset:
 
 To download the World-POI dataset, please visit our [OSF repository (v1)](https://osf.io/p96uf/files) and [OSF repository (v2)](https://osf.io/dm7yp/files).
